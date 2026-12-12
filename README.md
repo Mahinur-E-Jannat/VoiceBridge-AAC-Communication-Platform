@@ -1,5 +1,5 @@
 # VoiceBridge – AAC Communication Platform
-![VoiceBridge Project Cover](voicebridge-cover.png)
+![VoiceBridge_Cover](voicebridge-cover.png)
 
 VoiceBridge is an academic software project exploring an Augmentative and Alternative Communication (AAC) platform for children and other people who rely on visual or voice-assisted communication.
 
