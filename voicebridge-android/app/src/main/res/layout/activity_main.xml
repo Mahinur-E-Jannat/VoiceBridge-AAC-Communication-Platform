@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="6dp"
+    android:background="@color/background_light"
+    android:keepScreenOn="true">
+
+    <!-- ============ SENTENCE STRIP HEADER ============ -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="6dp"
+        android:gravity="center_vertical">
+
+        <!-- Settings cog (top-left) -->
+        <ImageButton
+            android:id="@+id/btn_settings"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:src="@android:drawable/ic_menu_preferences"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Settings"
+            android:layout_marginEnd="8dp" />
+
+        <!-- High-Contrast Toggle -->
+        <Switch
+            android:id="@+id/toggle_high_contrast"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="HC"
+            android:textSize="12sp"
+            android:textColor="@color/ink_soft"
+            android:contentDescription="Toggle High Contrast Mode"
+            android:layout_marginEnd="8dp" />
+
+        <!-- Switch-Focus Toggle -->
+        <Switch
+            android:id="@+id/toggle_switch_focus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SF"
+            android:textSize="12sp"
+            android:textColor="@color/ink_soft"
+            android:contentDescription="Toggle Switch Focus Mode"
+            android:layout_marginEnd="8dp" />
+
+        <!-- The strip itself, in a card-like container -->
+        <FrameLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/strip_bg"
+            android:padding="6dp"
+            android:minHeight="64dp">
+
+            <TextView
+                android:id="@+id/tv_strip_empty"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="Tap an icon below to start a sentence"
+                android:textColor="@color/ink_soft"
+                android:textSize="14sp" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/sentence_strip"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="invisible"
+                android:clipToPadding="false"
+                android:paddingStart="2dp"
+                android:paddingEnd="2dp" />
+        </FrameLayout>
+
+        <!-- Clear (×) -->
+        <ImageButton
+            android:id="@+id/btn_clear_strip"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:src="@android:drawable/ic_menu_close_clear_cancel"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Clear strip"
+            android:visibility="invisible"
+            android:layout_marginStart="8dp" />
+
+        <!-- Speak button — the big actionable element -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_speak"
+            android:layout_width="wrap_content"
+            android:layout_height="56dp"
+            android:text="Speak"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingStart="20dp"
+            android:paddingEnd="24dp"
+            app:icon="@android:drawable/ic_lock_silent_mode_off"
+            app:iconGravity="textStart"
+            app:iconTint="@android:color/white"
+            app:cornerRadius="16dp"
+            android:backgroundTint="@color/colorPrimary"
+            android:textColor="@android:color/white"
+            android:alpha="0.4"
+            android:enabled="false"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
+
+    <!-- Board name (small, centered) -->
+    <TextView
+        android:id="@+id/tv_board_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textSize="12sp"
+        android:textColor="@color/ink_soft"
+        android:padding="2dp" />
+
+    <!-- ============ ICON GRID ============ -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_view_icons"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:overScrollMode="never"
+        android:scrollbars="none" />
+</LinearLayout>

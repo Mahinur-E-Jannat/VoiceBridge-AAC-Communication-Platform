@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VoiceBridge</string>
+
+    <string name="login_subtitle">One-time device setup</string>
+    <string name="server_url_hint">Server URL (e.g. http://10.0.2.2:8000)</string>
+    <string name="username_hint">Caregiver Username</string>
+    <string name="password_hint">Password</string>
+    <string name="child_id_hint">Child ID (from caregiver panel)</string>
+    <string name="btn_login">Set up device</string>
+
+    <string name="boards_title">Choose a board</string>
+    <string name="boards_empty">No boards yet. Ask the caregiver to create one and sync again.</string>
+</resources>
