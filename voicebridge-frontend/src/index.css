@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   VoiceBridge — Sanctuary base
+   ============================================================ */
+@layer base {
+  html, body, #root {
+    height: 100%;
+  }
+  body {
+    margin: 0;
+    font-family: "Manrope", system-ui, sans-serif;
+    background: #F9F9F6;
+    color: #1A1C1B;
+    -webkit-font-smoothing: antialiased;
+  }
+  /* Big page titles render in the Noto Serif display face. Pages use
+     `text-4xl font-extrabold` on <h1>; this gives them the serif look
+     without touching every page. */
+  h1, h2, .font-serif-display {
+    font-family: "Noto Serif", Georgia, serif;
+    letter-spacing: -0.01em;
+  }
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    vertical-align: middle;
+    user-select: none;
+  }
+}
+
+/* ============================================================
+   Reusable component classes referenced across all pages
+   ============================================================ */
+@layer components {
+
+  /* Soft white card on the cream canvas — the signature Sanctuary surface */
+  .vb-card {
+    @apply bg-surface-container-lowest rounded-3xl p-6
+           border border-outline-variant shadow-sanctuary;
+  }
+
+  /* Buttons */
+  .vb-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-2xl
+           bg-primary text-on-primary font-semibold
+           hover:bg-primary-container transition-colors shadow-sanctuary
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .vb-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-2xl
+           bg-secondary-container text-on-secondary-container font-semibold
+           hover:opacity-90 transition-opacity
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .vb-btn-tertiary {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-2xl
+           bg-tertiary-container text-on-tertiary-container font-semibold
+           hover:opacity-90 transition-opacity;
+  }
+  .vb-btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-2xl
+           bg-transparent text-on-surface-variant font-semibold
+           hover:bg-surface-container transition-colors;
+  }
+  .vb-btn-danger {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-2xl
+           bg-error-container text-on-error-container font-semibold
+           hover:opacity-90 transition-opacity;
+  }
+
+  /* Form controls */
+  .vb-input {
+    @apply w-full px-4 py-2.5 rounded-2xl bg-surface-container-low
+           border border-outline-variant text-on-surface
+           outline-none focus:border-primary focus:ring-2 focus:ring-primary/20
+           transition-shadow;
+  }
+  .vb-label {
+    @apply block text-sm font-semibold text-on-surface-variant mb-1.5;
+  }
+
+  /* Soft pill chip */
+  .vb-chip {
+    @apply inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-semibold;
+  }
+}
+
+/* Slide-in animation for the mobile drawer */
+@keyframes slidein {
+  from { transform: translateX(-100%); }
+  to   { transform: translateX(0); }
+}
+
+/* Gentle progress-ring rotation reset (used on Dashboard) */
+.vb-ring { transform: rotate(-90deg); transform-origin: center; }

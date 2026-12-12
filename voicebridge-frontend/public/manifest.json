@@ -1,0 +1,11 @@
+{
+  "name": "VoiceBridge",
+  "short_name": "VoiceBridge",
+  "description": "AAC communication boards for caregivers and children.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FBFDF9",
+  "theme_color": "#52625D",
+  "icons": []
+}

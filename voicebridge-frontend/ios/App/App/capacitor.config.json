@@ -1,0 +1,15 @@
+{
+	"appId": "com.voicebridge.app",
+	"appName": "VoiceBridge",
+	"webDir": "build",
+	"bundledWebRuntime": false,
+	"ios": {
+		"contentInset": "automatic",
+		"allowsLinkPreview": false
+	},
+	"server": {
+		"androidScheme": "https",
+		"iosScheme": "https"
+	},
+	"packageClassList": []
+}
