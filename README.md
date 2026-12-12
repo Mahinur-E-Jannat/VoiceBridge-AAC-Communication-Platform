@@ -62,15 +62,12 @@ flowchart LR
 
 ## Technology stack
 
-| Layer | Technologies |
-|---|---|
-| Web dashboard | React 18, React Router, Axios, Tailwind CSS, Chart.js |
-| Backend | Python, Django 4.2, Django REST Framework, Simple JWT |
-| Database | PostgreSQL |
-| Android application | Java, Android SDK, Room/SQLite, Retrofit, WorkManager |
-| Audio | Android SoundPool and TextToSpeech |
-| Security | JWT, encrypted Android preferences, TOTP MFA |
-| Local orchestration | Docker Compose |
+- Frontend: React.js, JavaScript, CSS
+- Backend: Python, Django REST Framework
+- Android: Java
+- iOS: Swift
+- Database: PostgreSQL
+- Containerization: Docker
 
 ## Repository structure
 
