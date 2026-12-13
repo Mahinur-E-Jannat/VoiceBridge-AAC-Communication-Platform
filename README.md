@@ -240,5 +240,6 @@ VoiceBridge may process sensitive information about children and caregivers. For
 
 ## Academic project
 
-Developed as a collaborative academic software project. Team members' contributions should be described individually and accurately when presenting the project in a portfolio.
+### Team Collaboration
 
+VoiceBridge was developed collaboratively by a three-member team as part of the **Object Oriented Programming II: Visual and Web Programming Lab**. All team members actively participated in the development process, contributing to frontend development, backend development, Android application development, system integration, and testing. The project reflects our collective effort, teamwork, and practical application of software engineering concepts.
